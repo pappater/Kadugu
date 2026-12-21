@@ -1,0 +1,6 @@
+{
+  "name": "கடுகு — எளிய தமிழ் இலக்கணக் கையேடு",
+  "description": "பயம் இல்லாமல் திருக்குறள், புறநானூறு, சங்க இலக்கியங்களைப் படித்துப் புரிந்துகொள்ள உதவும் எளிய தமிழ் இலக்கண ஆவணத்தளம்.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
