@@ -60,10 +60,17 @@ export function TableOfContents({
             </button>
             <button
               type="button"
+              onClick={() => onNavigatePage('sangam-books')}
+              className="text-left text-[12.5px] text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
+            >
+              சங்க நூல்கள் வழிகாட்டி →
+            </button>
+            <button
+              type="button"
               onClick={() => onNavigatePage('glossary')}
               className="text-left text-[12.5px] text-[var(--text-secondary)] hover:text-[var(--accent)] transition-colors"
             >
-              40 சங்கச் சொல் அகராதி →
+              சங்கச் சொல் அகராதி →
             </button>
             <button
               type="button"

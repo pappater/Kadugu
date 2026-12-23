@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { WORD_BREAKER_EXAMPLES } from '../data/wordBreakerData';
 
-type CategoryFilter = 'அனைத்தும்' | 'திருக்குறள்' | 'புறநானூறு' | 'பொது';
-const FILTERS: CategoryFilter[] = ['அனைத்தும்', 'திருக்குறள்', 'புறநானூறு', 'பொது'];
+type CategoryFilter = 'அனைத்தும்' | 'திருக்குறள்' | 'புறநானூறு' | 'சங்க இலக்கியம்' | 'பொது';
+const FILTERS: CategoryFilter[] = ['அனைத்தும்', 'திருக்குறள்', 'புறநானூறு', 'சங்க இலக்கியம்', 'பொது'];
 
 export function WordBreakerLab() {
   const [filter, setFilter] = useState<CategoryFilter>('அனைத்தும்');

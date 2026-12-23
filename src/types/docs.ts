@@ -48,7 +48,22 @@ export interface VerseWordToken {
 
 export interface ClassicVerse {
   id: string;
-  collection: 'திருக்குறள்' | 'புறநானூறு' | 'குறுந்தொகை';
+  collection:
+    | 'திருக்குறள்'
+    | 'புறநானூறு'
+    | 'குறுந்தொகை'
+    | 'நற்றிணை'
+    | 'ஐங்குறுநூறு'
+    | 'கலித்தொகை'
+    | 'அகநானூறு'
+    | 'பதிற்றுப்பத்து'
+    | 'பரிபாடல்'
+    | 'பத்துப்பாட்டு'
+    | 'நாலடியார்'
+    | 'பழமொழி நானூறு'
+    | 'சிலப்பதிகாரம்'
+    | 'மூதுரை'
+    | 'தொல்காப்பியம்';
   reference: string;
   author: string;
   lines: string[];
@@ -60,7 +75,7 @@ export interface ClassicVerse {
 
 export interface WordBreakerExample {
   id: string;
-  category: 'திருக்குறள்' | 'புறநானூறு' | 'பொது';
+  category: 'திருக்குறள்' | 'புறநானூறு' | 'சங்க இலக்கியம்' | 'பொது';
   joined: string;
   parts: { text: string; role: string }[];
   rule: string;
